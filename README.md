@@ -3,9 +3,9 @@
 Weekly coursework and practical exercises for the Web Development course.
 
 ## Overview
-This repository contains weekly lab tasks and coursework files developed for the semester-long Web Development course. It includes practical implementations of HTML, CSS, JavaScript, and server-side PHP running on the local XAMPP Apache environment.
+This repository contains the weekly coursework files developed after setting up the local XAMPP environment and running PHP scripts.
 
-## Repository Contents
-- `index.php`: Dynamic landing page displaying server runtime information and greeting via PHP.
-- `style.css`: Clean, responsive stylesheet providing modern layouts and styling.
-- `contact.html`: Interactive user submission form for capturing student feedback.
+## Coursework Files (PHP)
+1. **`index.php`**: XAMPP setup verification and server environment status (PHP version, Apache server software, dynamic date & time).
+2. **`calculator.php`**: PHP syntax implementation demonstrating arithmetic operations and conditional grading evaluation logic (`if-else`).
+3. **`student_form.php`**: Server-side form handling and processing using the PHP `$_POST` superglobal array with input validation.
